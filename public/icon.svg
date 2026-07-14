@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="ハコ">
+  <!-- maskable: 安全領域(中央80%)に収まるよう箱モチーフを配置。背景は accent 全面。 -->
+  <rect width="512" height="512" fill="#d2553b"/>
+  <!-- 箱(ハコ): フタと本体。白ライン + うっすら陰影。 -->
+  <g fill="none" stroke="#ffffff" stroke-width="18" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 本体 -->
+    <path d="M136 232 L256 292 L376 232 L376 356 L256 416 L136 356 Z" fill="#ffffff" fill-opacity="0.10"/>
+    <!-- フタ (上面) -->
+    <path d="M136 232 L256 172 L376 232 L256 292 Z" fill="#ffffff" fill-opacity="0.20"/>
+    <!-- 中央の合わせ目 -->
+    <path d="M256 292 L256 416"/>
+    <!-- リボン風の縦ライン -->
+    <path d="M256 172 L256 232" stroke-opacity="0.9"/>
+  </g>
+</svg>

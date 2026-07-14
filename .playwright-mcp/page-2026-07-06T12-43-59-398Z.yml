@@ -1,0 +1,71 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - generic [ref=e6]: ツンダカ
+    - generic [ref=e7]: 積読を金額で可視化 — iOS プロトタイプ
+  - generic [ref=e9]:
+    - generic:
+      - generic: 9:41
+      - generic:
+        - img
+        - img
+        - img
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e13]: ツンダカ
+        - generic [ref=e14]: ホーム
+      - generic [ref=e15]:
+        - generic [ref=e17]: ツンドク ソウガク
+        - generic [ref=e18]:
+          - generic [ref=e19]: ¥
+          - generic [ref=e20]: 27,830
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - generic [ref=e23]: サッスウ
+            - generic [ref=e24]: 13冊
+          - generic [ref=e25]:
+            - generic [ref=e26]: サイチョウ ホウチ
+            - generic [ref=e27]: 487日
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - generic [ref=e30]: コトシ ヨンダ
+          - generic [ref=e31]:
+            - generic [ref=e32]: "3"
+            - generic [ref=e33]: 冊
+          - generic [ref=e34]: 達成の記録
+        - generic [ref=e35]:
+          - generic [ref=e36]: ホシイ
+          - generic [ref=e37]:
+            - generic [ref=e38]: "2"
+            - generic [ref=e39]: 冊
+          - generic [ref=e40]: 予定 ¥4,400
+      - generic [ref=e42]: イマ ヨンデル
+      - generic [ref=e44]:
+        - generic [ref=e45] [cursor=pointer]:
+          - generic [ref=e47]: 積読の哲学
+          - generic [ref=e48]:
+            - generic [ref=e49]: 積読の哲学
+            - generic [ref=e50]: 佐藤 澪
+            - generic [ref=e54]: 96 / 384
+        - generic [ref=e55] [cursor=pointer]:
+          - generic [ref=e57]: 珈琲と自由
+          - generic [ref=e58]:
+            - generic [ref=e59]: 珈琲と自由
+            - generic [ref=e60]: 三浦 律
+            - generic [ref=e64]: 74 / 232
+      - generic [ref=e65]:
+        - generic [ref=e66] [cursor=pointer]: 積読カードを作る
+        - img [ref=e68] [cursor=pointer]
+    - generic [ref=e70]:
+      - generic [ref=e71] [cursor=pointer]:
+        - img [ref=e72]
+        - generic [ref=e74]: ホーム
+      - generic [ref=e75] [cursor=pointer]:
+        - img [ref=e76]
+        - generic [ref=e81]: ホンダナ
+      - img [ref=e84] [cursor=pointer]
+      - generic [ref=e86] [cursor=pointer]:
+        - img [ref=e87]
+        - generic [ref=e90]: カード
+      - generic [ref=e91] [cursor=pointer]:
+        - img [ref=e92]
+        - generic [ref=e95]: 設定

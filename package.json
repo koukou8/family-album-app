@@ -1,0 +1,34 @@
+{
+  "name": "hako",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 4321",
+    "build": "next build",
+    "start": "next start -p 4321",
+    "lint": "next lint",
+    "test": "node --test lib/auth.test.mjs lib/album.test.mjs lib/reactions.test.mjs lib/anniversary.test.mjs lib/reminders.test.mjs lib/costs.test.mjs lib/data/persistence.test.mjs lib/data/store-logic.test.mjs",
+    "seed:reset": "node scripts/seed-reset.mjs",
+    "gen:vapid": "node scripts/gen-vapid.mjs"
+  },
+  "dependencies": {
+    "next": "^15.5.4",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "@supabase/supabase-js": "^2.48.1",
+    "@supabase/ssr": "^0.5.2",
+    "web-push": "^3.6.7",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^5.0.0",
+    "@aws-sdk/client-s3": "^3.735.0",
+    "@aws-sdk/s3-request-presigner": "^3.735.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "@types/node": "^22.10.7",
+    "@types/react": "^19.0.7",
+    "@types/react-dom": "^19.0.3",
+    "@types/leaflet": "^1.9.16",
+    "@types/web-push": "^3.6.4"
+  }
+}

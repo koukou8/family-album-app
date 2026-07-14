@@ -1,0 +1,67 @@
+- application "ツンダカ" [ref=e4]:
+  - generic [ref=e5]:
+    - generic [ref=e6]: 9:41
+    - generic [ref=e8]:
+      - img [ref=e9]
+      - img [ref=e14]
+      - img [ref=e19]
+    - main [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - heading "ツンダカ" [level=1] [ref=e26]
+          - paragraph [ref=e27]: ホーム
+        - region "積読総額" [ref=e28]:
+          - paragraph [ref=e29]: ツンドク ソウガク
+          - generic [ref=e30]: ¥27,830
+          - generic [ref=e31]:
+            - generic [ref=e32]:
+              - paragraph [ref=e33]: サッスウ
+              - generic [ref=e34]: 13冊
+            - generic [ref=e35]:
+              - paragraph [ref=e36]: サイチョウ ホウチ
+              - generic [ref=e37]: 487日
+        - region "統計" [ref=e38]:
+          - article [ref=e39]:
+            - paragraph [ref=e40]: コトシ ヨンダ
+            - generic [ref=e41]: 3冊
+            - paragraph [ref=e42]: 達成の記録
+          - article [ref=e43]:
+            - paragraph [ref=e44]: ホシイ
+            - generic [ref=e45]: 2冊
+            - paragraph [ref=e46]: 予定 ¥4,400
+        - heading "イマ ヨンデル" [level=2] [ref=e48]
+        - 'button "読書中: 積読の哲学 の詳細を開く" [ref=e50] [cursor=pointer]':
+          - generic [ref=e52]: 積読の哲学
+          - generic [ref=e53]:
+            - heading "積読の哲学" [level=3] [ref=e54]
+            - paragraph [ref=e55]: 佐藤 澪
+            - generic [ref=e56]:
+              - progressbar "進捗 96 / 384 ページ" [ref=e57]
+              - generic [ref=e59]: 96 / 384
+        - 'button "読書中: 珈琲と自由 の詳細を開く" [ref=e60] [cursor=pointer]':
+          - generic [ref=e62]: 珈琲と自由
+          - generic [ref=e63]:
+            - heading "珈琲と自由" [level=3] [ref=e64]
+            - paragraph [ref=e65]: 三浦 律
+            - generic [ref=e66]:
+              - progressbar "進捗 74 / 232 ページ" [ref=e67]
+              - generic [ref=e69]: 74 / 232
+        - generic [ref=e70]:
+          - button "積読カードを作る" [ref=e71] [cursor=pointer]
+          - button "本を登録する" [ref=e72] [cursor=pointer]:
+            - img [ref=e73]
+    - navigation "メインナビゲーション" [ref=e75]:
+      - button "ホーム" [ref=e76] [cursor=pointer]:
+        - img [ref=e77]
+        - generic [ref=e81]: ホーム
+      - button "ホンダナ" [ref=e82] [cursor=pointer]:
+        - img [ref=e83]
+        - generic [ref=e88]: ホンダナ
+      - button "本を登録する" [ref=e89] [cursor=pointer]:
+        - img [ref=e90]
+      - button "カード" [ref=e92] [cursor=pointer]:
+        - img [ref=e93]
+        - generic [ref=e97]: カード
+      - button "設定" [ref=e98] [cursor=pointer]:
+        - img [ref=e99]
+        - generic [ref=e104]: 設定

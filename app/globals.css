@@ -1,0 +1,174 @@
+/* ===== ハコ デザイントークン (screen_mock.html から厳密抽出) ===== */
+:root {
+  --accent: #d2553b; /* テラコッタ: ふたり予定・強調・リンク・FAB・選択日・アクティブタブ */
+  --bg-app: #fafafa;
+  --bg-outer: #e4e4e4;
+  --bg-card: #ffffff;
+  --bg-photo: #e9e9e9;
+  --border: #ececec;
+  --border-2: #e0e0e0;
+  --border-3: #f0f0f0;
+  --text: #1a1a1a;
+  --text-2: #333333;
+  --text-muted: #6b6b6b;
+  --text-faint: #9a9a9a;
+  --text-fainter: #b0b0b0;
+  --text-disabled: #d8d8d8;
+  --shell-w: 440px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: var(--bg-outer);
+  color: var(--text);
+  font-family: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* ===== モバイルアプリシェル (実機フルスクリーン / PCは中央440px) ===== */
+.app-shell {
+  position: relative;
+  width: 100%;
+  max-width: var(--shell-w);
+  height: 100dvh;
+  margin: 0 auto;
+  background: var(--bg-app);
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.04);
+}
+
+/* 画面コンテンツのスクロール領域 (タブバー分だけ下を空ける) */
+.scroll-area {
+  position: absolute;
+  inset: 0 0 82px 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* 画面切替フェードイン */
+.scr {
+  animation: fadein 0.25s ease;
+}
+
+/* 各画面の共通パディング (ステータスバーが無いので上は控えめ + セーフエリア) */
+.screen-pad {
+  padding: calc(26px + env(safe-area-inset-top, 0px)) 22px 26px;
+}
+
+/* 横スクロール: スクロールバー非表示 */
+.hscroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.hscroll::-webkit-scrollbar {
+  display: none;
+}
+.scroll-area {
+  scrollbar-width: thin;
+}
+
+/* タップフィードバック */
+.tapscale {
+  -webkit-tap-highlight-color: transparent;
+}
+.tapscale:active {
+  transform: scale(0.96);
+  transition: transform 0.1s;
+}
+
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes slideup {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes pop {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ===== Leaflet (地図) の見た目調整 ===== */
+/* divIcon の既定の白背景/枠を消す (accent 雫 SVG だけを見せる) */
+.hako-pin-wrap {
+  background: transparent;
+  border: none;
+}
+.hako-pin {
+  position: relative;
+}
+/* ピンの上に被せるタイトルラベル (mock 準拠: 白ピル) */
+.hako-pin-label {
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: #fff;
+  border: 1px solid var(--border-2);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 20px;
+  color: #1a1a1a;
+  pointer-events: none; /* ラベルはクリックを透過し、ピン本体でクリックを拾う */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+/* 地図コンテナはアプリシェル内。オーバーレイ(z:50)/タブバーより下に置く */
+.leaflet-container {
+  z-index: 0;
+  background: #eef0f1;
+  font-family: inherit;
+}
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom {
+  z-index: 1;
+}
+/* 帰属表記・ズームコントロールを小さめに (モバイル) */
+.leaflet-control-attribution {
+  font-size: 9.5px;
+  background: rgba(255, 255, 255, 0.85);
+}
+.leaflet-control-attribution a {
+  color: #6b6b6b;
+}
+.leaflet-bar a {
+  color: #1a1a1a;
+}
+/* Popup 内のボタンを素の見た目に */
+.leaflet-popup-content {
+  margin: 9px 12px;
+}

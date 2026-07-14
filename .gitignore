@@ -1,0 +1,39 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env
+.env
+.env*.local
+# ドット無しの env.local (サンドボックスが .env* 書込を拒否する環境向けの代替。VAPID 鍵等を保存)
+env.local
+
+# local data backend / uploads
+/data/*.json
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# vercel / typescript
+.vercel
+*.tsbuildinfo
+
+# large design source (kept out of repo)
+screen_mock.html

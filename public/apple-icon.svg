@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-label="ハコ">
+  <!-- Apple touch icon: 角丸は iOS 側が付けるため全面塗り。中央に箱モチーフ。 -->
+  <rect width="180" height="180" fill="#d2553b"/>
+  <g fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M48 82 L90 103 L132 82 L132 126 L90 147 L48 126 Z" fill="#ffffff" fill-opacity="0.10"/>
+    <path d="M48 82 L90 61 L132 82 L90 103 Z" fill="#ffffff" fill-opacity="0.20"/>
+    <path d="M90 103 L90 147"/>
+    <path d="M90 61 L90 82" stroke-opacity="0.9"/>
+  </g>
+</svg>
